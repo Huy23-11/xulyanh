@@ -1,0 +1,12 @@
+preprocess_step01/images.tar.gz
+preprocess_step01/annotations.tar.gz
+preprocess_step01/val2017/
+preprocess_step01/instances_val2017.json
+preprocess_step01/train/
+preprocess_step01/knn_model.pkl
+preprocess_step01/yolov8n.pt
+preprocess_step01/yolov8s.pt
+preprocess_step01/debug_output/
+__pycache__/
+*.pyc
+.venv/
